@@ -147,5 +147,3 @@ Undocumented
 * seq_next
 * seq_prev
 
-
-*For a detailed description of each Open edX event, please visit the* `official edX Research Guide <https://edx.readthedocs.io/projects/devdata/en/stable/internal_data_formats/tracking_logs.html#student-events>`_
