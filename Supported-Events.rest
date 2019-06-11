@@ -1,5 +1,6 @@
 
 The Open edX Caliper Tracking app transforms the following Open edX events:
+
 * `edx.certificate.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-certificate-created>`_
 * `edx.certificate.shared <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-certificate-shared>`_
 * `edx.certificate.evidence_visited <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-certificate-evidence-visited>`_
