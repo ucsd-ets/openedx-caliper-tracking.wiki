@@ -145,3 +145,8 @@ Open edX Caliper Tracking app transforms the following Open edX events:
 * xblock.survey.submitted
 * xblock.survey.view_results
 * xmodule.partitions.assigned_user_to_partition
+
+Detailed Description
+####################
+
+Detailed description of each Open edX event can be found on `edX official docs <https://edx.readthedocs.io/projects/devdata/en/stable/internal_data_formats/tracking_logs.html>`_
