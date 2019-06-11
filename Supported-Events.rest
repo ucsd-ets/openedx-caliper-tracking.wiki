@@ -1,6 +1,5 @@
 
 The Open edX Caliper Tracking app transforms the following Open edX events:
-
 * `edx.certificate.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-certificate-created>`_
 * `edx.certificate.shared <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-certificate-shared>`_
 * `edx.certificate.evidence_visited <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-certificate-evidence-visited>`_
@@ -75,7 +74,7 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.team.searched <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-team-searched>`_
 * `xmodule.partitions.assigned_user_to_partition <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xmodule-partitions-assigned-user-to-partition>`_
 * `xblock.split_test.child_render <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-split-test-child-render>`_
-* `book <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-bookmark-accessed>`_
+* `book <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#book>`_
 * `textbook.pdf.thumbnails.toggled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-thumbnails-toggled>`_
 * `textbook.pdf.thumbnail.navigated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-thumbnail-navigated>`_
 * `textbook.pdf.outline.toggled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-outline-toggled>`_
@@ -112,6 +111,7 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `stop_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#stop-video-edx-video-stopped>`_
 * `video_hide_cc_menu <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#video-hide-cc-menu-edx-video-language-menu-hidden>`_
 * `video_show_cc_menu <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#video-show-cc-menu-edx-video-language-menu-shown>`_
+
 
 Undocumented
 ************
