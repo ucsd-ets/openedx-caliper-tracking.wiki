@@ -1,25 +1,123 @@
 
 The Open edX Caliper Tracking app transforms the following Open edX events:
 
-* book
+* `edx.certificate.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-certificate-created>`_
+* `edx.certificate.shared <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-certificate-shared>`_
+* `edx.certificate.evidence_visited <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-certificate-evidence-visited>`_
+* `edx.cohort.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-cohort-created>`_
+* `edx.cohort.user_added <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-cohort-user-added>`_
+* `edx.cohort.user_removed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-cohort-user-removed>`_
+* `edx.done.toggled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-done-toggled>`_
+* `edx.librarycontentblock.content.assigned <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-librarycontentblock-content-assigned>`_
+* `edx.librarycontentblock.content.removed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-librarycontentblock-content-removed>`_
+* `edx.ui.lms.link_clicked <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-ui-lms-link-clicked>`_
+* `edx.ui.lms.sequence.next_selected <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-ui-lms-sequence-next-selected>`_
+* `edx.ui.lms.sequence.previous_selected <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-ui-lms-sequence-previous-selected>`_
+* `edx.bookmark.accessed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-bookmark-accessed>`_
+* `edx.bookmark.added <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-bookmark-added>`_
+* `edx.bookmark.listed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-bookmark-listed>`_
+* `edx.bookmark.removed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-bookmark-removed>`_
+* `edx.course.tool.accessed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-tool-accessed>`_
+* `edx.forum.comment.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-comment-created>`_
+* `edx.forum.response.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-response-created>`_
+* `edx.forum.response.voted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-response-voted>`_
+* `edx.forum.searched <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-searched>`_
+* `edx.forum.thread.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-thread-created>`_
+* `edx.forum.thread.viewed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-thread-viewed>`_
+* `edx.forum.thread.voted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-thread-voted>`_
+* `edx.drag_and_drop_v2.feedback.closed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-drag-and-drop-v2-feedback-closed>`_
+* `edx.drag_and_drop_v2.feedback.opened <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-drag-and-drop-v2-feedback-opened>`_
+* `edx.drag_and_drop_v2.item.dropped <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-drag-and-drop-v2-item-dropped>`_
+* `edx.drag_and_drop_v2.item.picked_up <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-drag-and-drop-v2-item-picked-up>`_
+* `edx.drag_and_drop_v2.loaded <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-drag-and-drop-v2-loaded>`_
+* `edx.course.enrollment.activated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-enrollment-activated-and-edx-course-enrollment-deactivated>`_
+* `edx.course.enrollment.deactivated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-enrollment-activated-and-edx-course-enrollment-deactivated>`_
+* `edx.course.enrollment.mode_changed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-enrollment-mode-changed>`_
+* `edx.course.enrollment.upgrade.clicked <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-enrollment-upgrade-clicked>`_
+* `edx.course.enrollment.upgrade.succeeded <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-enrollment-upgrade-succeeded>`_
+* `openassessmentblock.get_peer_submission <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-get-peer-submission>`_
+* `openassessmentblock.get_submission_for_staff_grading <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-get-submission-for-staff-grading>`_
+* `openassessmentblock.peer_assess <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-peer-assess>`_
+* `openassessmentblock.self_assess <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-self-assess>`_
+* `openassessmentblock.staff_assess <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-staff-assess>`_
+* `openassessmentblock.submit_feedback_on_assessments <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-submit-feedback-on-assessments>`_
+* `openassessmentblock.create_submission <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-create-submission>`_
+* `openassessmentblock.save_submission <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-save-submission>`_
+* `openassessment.student_training_assess_example <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessment-student-training-assess-example>`_
+* `ubc.peer_instruction.accessed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#ubc-peer-instruction-accessed>`_
+* `ubc.peer_instruction.original_submitted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#ubc-peer-instruction-original-submitted>`_
+* `ubc.peer_instruction.revised_submitted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#ubc-peer-instruction-revised-submitted>`_
+* `xblock.poll.submitted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-poll-submitted>`_
+* `xblock.poll.view_results <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-poll-view-results>`_
+* `xblock.survey.submitted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-survey-submitted>`_
+* `xblock.survey.view_results <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-survey-view-results>`_
+* `edx.problem.hint.demandhint_displayed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-problem-hint-demandhint-displayed>`_
+* `edx.problem.hint.feedback_displayed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-problem-hint-feedback-displayed>`_
+* `problem_check <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#problem-check>`_
+* `problem_check_fail <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#problem-check-fail>`_
+* `problem_graded <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#problem-graded>`_
+* `problem_rescore <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#problem-rescore>`_
+* `problem_reset <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#problem-reset>`_
+* `problem_save <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#problem-save>`_
+* `problem_show <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#problem-show>`_
+* `reset_problem <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#reset-problem>`_
+* `reset_problem_fail <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#reset-problem-fail>`_
+* `save_problem_fail <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#save-problem-fail>`_
+* `save_problem_success <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#save-problem-success>`_
+* `showanswer <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#showanswer>`_
+* `edx.team.activity_updated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-team-activity-updated>`_
+* `edx.team.changed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-team-changed>`_
+* `edx.team.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html>`_
+* `edx.team.deleted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-team-deleted>`_
+* `edx.team.learner_added <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-team-learner-added>`_
+* `edx.team.learner_removed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-team-learner-removed>`_
+* `edx.team.page_viewed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-team-page-viewed>`_
+* `edx.team.searched <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-team-searched>`_
+* `xmodule.partitions.assigned_user_to_partition <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xmodule-partitions-assigned-user-to-partition>`_
+* `xblock.split_test.child_render <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-split-test-child-render>`_
+* `book <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-bookmark-accessed>`_
+* `textbook.pdf.thumbnails.toggled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-thumbnails-toggled>`_
+* `textbook.pdf.thumbnail.navigated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-thumbnail-navigated>`_
+* `textbook.pdf.outline.toggled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-outline-toggled>`_
+* `textbook.pdf.chapter.navigated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-chapter-navigated>`_
+* `textbook.pdf.page.navigated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html>`_
+* `textbook.pdf.zoom.buttons.changed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-zoom-buttons-changed>`_
+* `textbook.pdf.zoom.menu.changed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-zoom-menu-changed>`_
+* `textbook.pdf.display.scaled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-display-scaled>`_
+* `textbook.pdf.page.scrolled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-page-scrolled>`_
+* `textbook.pdf.search.executed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-search-executed>`_
+* `textbook.pdf.search.navigatednext <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-search-navigatednext>`_
+* `textbook.pdf.search.highlight.toggled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-search-highlight-toggled>`_
+* `textbook.pdf.searchcasesensitivity.toggled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-searchcasesensitivity-toggled>`_
+* `edx.googlecomponent.calendar.displayed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-googlecomponent-calendar-displayed>`_
+* `edx.googlecomponent.document.displayed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-googlecomponent-document-displayed>`_
+* `oppia.exploration.completed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#oppia-exploration-completed>`_
+* `oppia.exploration.loaded <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#oppia-exploration-loaded>`_
+* `oppia.exploration.state.changed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#oppia-exploration-state-changed>`_
+* `edx.special_exam.practice.attempt.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-created-edx-special-exam-practice-attempt-created-and-edx-special-exam-timed-attempt-created>`_
+* `edx.special_exam.timed.attempt.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-created-edx-special-exam-practice-attempt-created-and-edx-special-exam-timed-attempt-created>`_
+* `edx.special_exam.timed.attempt.deleted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-deleted-edx-special-exam-practice-attempt-deleted-and-edx-special-exam-timed-attempt-deleted>`_
+* `edx.special_exam.timed.attempt.ready_to_submit <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-ready-to-submit-edx-special-exam-practice-attempt-ready-to-submit-and-edx-special-exam-timed-attempt-ready-to-submit>`_
+* `edx.special_exam.timed.attempt.started <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-started-edx-special-exam-practice-attempt-started-and-edx-special-exam-timed-attempt-started>`_
+* `edx.special_exam.timed.attempt.submitted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-submitted-edx-special-exam-practice-attempt-submitted-and-edx-special-exam-timed-attempt-submitted>`_
+* `hide_transcript <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#hide-transcript-edx-video-transcript-hidden>`_
+* `edx.video.closed_captions.hidden <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-video-closed-captions-hidden>`_
+* `edx.video.closed_captions.shown <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-video-closed-captions-shown>`_
+* `load_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#load-video-edx-video-loaded>`_
+* `pause_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#pause-video-edx-video-paused>`_
+* `play_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html>`_
+* `seek_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#seek-video-edx-video-position-changed>`_
+* `show_transcript <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#show-transcript-edx-video-transcript-shown>`_
+* `speed_change_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#speed-change-video>`_
+* `stop_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#stop-video-edx-video-stopped>`_
+* `video_hide_cc_menu <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#video-hide-cc-menu-edx-video-language-menu-hidden>`_
+* `video_show_cc_menu <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#video-show-cc-menu-edx-video-language-menu-shown>`_
+
+Undocumented
+************
 * edx.bi.course.upgrade.sidebarupsell.displayed
-* edx.bookmark.accessed
-* edx.bookmark.added
-* edx.bookmark.listed
-* edx.bookmark.removed
-* edx.certificate.created
-* edx.certificate.evidence_visited
-* edx.certificate.shared
-* edx.cohort.created
 * edx.cohort.creation_requested
 * edx.cohort.user_add_requested
-* edx.cohort.user_added
-* edx.cohort.user_removed
-* edx.course.enrollment.activated
-* edx.course.enrollment.deactivated
-* edx.course.enrollment.mode_changed
-* edx.course.enrollment.upgrade.clicked
-* edx.course.enrollment.upgrade.succeeded
 * edx.course.home.resume_course.clicked
 * edx.course.student_notes.added
 * edx.course.student_notes.deleted
@@ -28,121 +126,23 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * edx.course.student_notes.searched
 * edx.course.student_notes.used_unit_link
 * edx.course.student_notes.viewed
-* edx.course.tool.accessed
-* edx.done.toggled
-* edx.drag_and_drop_v2.feedback.closed
-* edx.drag_and_drop_v2.feedback.opened
-* edx.drag_and_drop_v2.item.dropped
-* edx.drag_and_drop_v2.item.picked_up
-* edx.drag_and_drop_v2.loaded
-* edx.forum.comment.created
-* edx.forum.response.created
-* edx.forum.response.voted
-* edx.forum.searched
-* edx.forum.thread.created
-* edx.forum.thread.viewed
-* edx.forum.thread.voted
-* edx.googlecomponent.calendar.displayed
-* edx.googlecomponent.document.displayed
 * edx.grades.grading_policy_changed
 * edx.grades.problem.rescored
 * edx.grades.problem.score_overridden
 * edx.grades.problem.state_deleted
 * edx.grades.problem.submitted
-* edx.librarycontentblock.content.assigned
-* edx.librarycontentblock.content.removed
-* edx.problem.hint.demandhint_displayed
-* edx.problem.hint.feedback_displayed
-* edx.special_exam.practice.attempt.created
 * edx.special_exam.practice.created
 * edx.special_exam.practice.updated
 * edx.special_exam.proctored.created
 * edx.special_exam.proctored.updated
-* edx.special_exam.timed.attempt.created
-* edx.special_exam.timed.attempt.deleted
-* edx.special_exam.timed.attempt.ready_to_submit
-* edx.special_exam.timed.attempt.started
-* edx.special_exam.timed.attempt.submitted
 * edx.special_exam.timed.created
 * edx.special_exam.timed.updated
-* edx.team.activity_updated
-* edx.team.changed
-* edx.team.created
-* edx.team.deleted
-* edx.team.learner_added
-* edx.team.learner_removed
-* edx.team.page_viewed
-* edx.team.searched
-* edx.ui.lms.link_clicked
-* edx.ui.lms.sequence.next_selected
-* edx.ui.lms.sequence.previous_selected
 * edx.user.login
 * edx.user.logout
 * edx.user.settings.changed
 * edx.user.settings.viewed
-* edx.video.closed_captions.hidden
-* edx.video.closed_captions.shown
-* hide_transcript
-* load_video
-* openassessment.student_training_assess_example
-* openassessmentblock.create_submission
-* openassessmentblock.get_peer_submission
-* openassessmentblock.get_submission_for_staff_grading
-* openassessmentblock.peer_assess
 * openassessmentblock.save_files_descriptions
-* openassessmentblock.save_submission
-* openassessmentblock.self_assess
-* openassessmentblock.staff_assess
-* openassessmentblock.submit_feedback_on_assessments
-* oppia.exploration.completed
-* oppia.exploration.loaded
-* oppia.exploration.state.changed
 * page_close
-* pause_video
-* play_video
-* problem_check
-* problem_check_fail
-* problem_graded
-* problem_rescore
-* problem_reset
-* problem_save
-* problem_show
-* reset_problem
-* reset_problem_fail
-* save_problem_fail
-* save_problem_success
-* seek_video
 * seq_goto
 * seq_next
 * seq_prev
-* show_transcript
-* showanswer
-* speed_change_video
-* stop_video
-* textbook.pdf.chapter.navigated
-* textbook.pdf.display.scaled
-* textbook.pdf.outline.toggled
-* textbook.pdf.page.navigated
-* textbook.pdf.page.scrolled
-* textbook.pdf.search.executed
-* textbook.pdf.search.highlight.toggled
-* textbook.pdf.search.navigatednext
-* textbook.pdf.searchcasesensitivity.toggled
-* textbook.pdf.thumbnail.navigated
-* textbook.pdf.thumbnails.toggled
-* textbook.pdf.zoom.buttons.changed
-* textbook.pdf.zoom.menu.changed
-* ubc.peer_instruction.accessed
-* ubc.peer_instruction.original_submitted
-* ubc.peer_instruction.revised_submitted
-* video_hide_cc_menu
-* video_show_cc_menu
-* xblock.poll.submitted
-* xblock.poll.view_results
-* xblock.split_test.child_render
-* xblock.survey.submitted
-* xblock.survey.view_results
-* xmodule.partitions.assigned_user_to_partition
-
-
-*For a detailed description of each Open edX event, please visit the* `official edX Research Guide <https://edx.readthedocs.io/projects/devdata/en/stable/internal_data_formats/tracking_logs.html#student-events>`_
