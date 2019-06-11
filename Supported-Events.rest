@@ -1,15 +1,5 @@
-*************************
-Open edX Caliper Tracking
-*************************
-
-
-Description
-###########
-
-Open edX Caliper Tracking can be used to transform the edX traditional event logs into `Caliper Analytics Specifications <https://www.imsglobal.org/activity/caliper>`_ provided by `IMS Global <http://imsglobal.org>`_. Generated logs can be consumed by any analytics application which is compatible with Caliper Standard.
-
 Supported Events
-#################
+################
 
 Open edX Caliper Tracking app transforms the following Open edX events:
 
@@ -155,30 +145,3 @@ Open edX Caliper Tracking app transforms the following Open edX events:
 * xblock.survey.submitted
 * xblock.survey.view_results
 * xmodule.partitions.assigned_user_to_partition
-
-License
-#######
-
-The code in this repository is licensed under the GPL v3.0 unless otherwise noted. Please see `LICENSE <./LICENSE>`_ for details.
-
-
-How To Contribute
-#################
-
-To contribute, please make a pull request in this repositry on Github: `Open edX Caliper Tracking <https://github.com/ucsd-ets/openedx-caliper-tracking>`_. If you have any question or issue, please feel free to open an issue on Github: `Open edX Caliper Tracking <https://github.com/ucsd-ets/openedx-caliper-tracking>`_.
-
-
-Contributors
-############
-
-* `Muhammad Zeeshan <https://github.com/zee-pk>`_
-* `Saad Ali <https://github.com/NIXKnight>`_
-* `Husnain Raza Ghaffar <https://github.com/HusnainRazaGhaffar>`_
-* `Aroosha Arif <https://github.com/arooshaarif>`_
-* `Osama Arshad <https://github.com/asamolion>`_
-* `Tehreem Sadat <https://github.com/tehreem-sadat>`_
-* `Muhammad Arslan <https://github.com/arslanhashmi>`_
-* `Danial Malik <https://github.com/danialmalik>`_
-* `Hamza Farooq <https://github.com/HamzaIbnFarooq>`_
-* `Hassan Tariq <https://github.com/imhassantariq>`_
-* `Muhammad Umar Khan <https://github.com/mumarkhan999>`_
