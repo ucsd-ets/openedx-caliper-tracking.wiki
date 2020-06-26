@@ -147,3 +147,22 @@ Undocumented
 * seq_goto
 * seq_next
 * seq_prev
+
+New Ironwood release events will by supported by August 2020:
+
+edx.bi.user.account.authenticated
+edx.bi.user.account.linked
+edx.course.goal.added
+edx.course.goal.updated
+edx.bi.user.certificate.generate
+edx.bi.email.sent
+edx.bi.verify.submitted
+edx.bi.schedule.suppressed
+edx.bi.user.org_email.opted_in
+edx.bi.user.org_email.opted_out
+edx.bi.user.account.registered
+edx.course.enrollment.activated
+edx.course.enrollment.deactivated
+edx.course.enrollment.mode_changed
+Refunded Order
+Completed Order
