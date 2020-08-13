@@ -26,10 +26,8 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.forum.thread.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-thread-created>`_
 * `edx.forum.thread.viewed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-thread-viewed>`_
 * `edx.forum.thread.voted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-thread-voted>`_ 
-* `edx.grades.problem.score_overridden 
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-grades-problem-score-overridden>`_ 
-* `edx.grades.problem.state_deleted
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-grades-problem-state-deleted>`_
+* `edx.grades.problem.score_overridden<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-grades-problem-score-overridden>`_
+* `edx.grades.problem.state_deleted<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-grades-problem-state-deleted>`_
 * `edx.grades.problem.submitted
 <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-grades-problem-submitted>`_
 * `edx.drag_and_drop_v2.feedback.closed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-drag-and-drop-v2-feedback-closed>`_
