@@ -6,6 +6,7 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.certificate.evidence_visited <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-certificate-evidence-visited>`_
 * `edx.cohort.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-cohort-created>`_
 * `edx.cohort.creation_requested <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-cohort-creation-requested>`_
+* `edx.cohort.user_add_requested <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-cohort-user-add-requested>`_
 * `edx.cohort.user_added <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-cohort-user-added>`_
 * `edx.cohort.user_removed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-cohort-user-removed>`_
 * `edx.done.toggled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-done-toggled>`_
@@ -26,6 +27,7 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.forum.thread.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-thread-created>`_
 * `edx.forum.thread.viewed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-thread-viewed>`_
 * `edx.forum.thread.voted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-thread-voted>`_ 
+* `edx.grades.problem.rescored <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-grades-problem-rescored>`_
 * `edx.grades.problem.score_overridden <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-grades-problem-score-overridden>`_
 * `edx.grades.problem.state_deleted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-grades-problem-state-deleted>`_
 * `edx.grades.problem.submitted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-grades-problem-submitted>`_
