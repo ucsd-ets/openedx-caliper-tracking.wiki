@@ -147,10 +147,6 @@ Undocumented
 * edx.user.settings.changed
 * edx.user.settings.viewed
 * openassessmentblock.save_files_descriptions
-
-New Ironwood release events will by supported by August 2020:
-************
-
 * edx.bi.user.account.authenticated
 * edx.bi.user.account.linked
 * edx.course.goal.added
@@ -165,5 +161,8 @@ New Ironwood release events will by supported by August 2020:
 * edx.course.enrollment.activated
 * edx.course.enrollment.deactivated
 * edx.course.enrollment.mode_changed
+
+Coming Soon:
+************
 * Refunded Order
 * Completed Order
