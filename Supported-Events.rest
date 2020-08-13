@@ -105,8 +105,7 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `oppia.exploration.completed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#oppia-exploration-completed>`_
 * `oppia.exploration.loaded <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#oppia-exploration-loaded>`_
 * `oppia.exploration.state.changed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#oppia-exploration-state-changed>`_
-* `edx.special_exam.practice.created
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-created-edx-special-exam-practice-created-and-edx-special-exam-timed-created>`_
+* `edx.special_exam.practice.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-created-edx-special-exam-practice-created-and-edx-special-exam-timed-created>`_
 * `edx.special_exam.practice.updated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-updated-edx-special-exam-practice-updated-and-edx-special-exam-timed-updated>`_
 * `edx.special_exam.practice.attempt.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-created-edx-special-exam-practice-attempt-created-and-edx-special-exam-timed-attempt-created>`_
 * `edx.special_exam.proctored.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-created-edx-special-exam-practice-created-and-edx-special-exam-timed-created>`_
