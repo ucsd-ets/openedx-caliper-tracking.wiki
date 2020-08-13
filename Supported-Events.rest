@@ -44,10 +44,8 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.course.student_notes.edited <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_edited>`_
 * `edx.course.student_notes.notes_page_viewed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_notes_page_viewed>`_
 * `edx.course.student_notes.searched <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_searched>`_
-* `edx.course.student_notes.used_unit_link
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_used_unit_link>`_
-* `edx.course.student_notes.viewed
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_viewed>`_
+* `edx.course.student_notes.used_unit_link <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_used_unit_link>`_
+* `edx.course.student_notes.viewed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_viewed>`_
 * `openassessmentblock.get_peer_submission <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-get-peer-submission>`_
 * `openassessmentblock.get_submission_for_staff_grading <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-get-submission-for-staff-grading>`_
 * `openassessmentblock.peer_assess <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-peer-assess>`_
@@ -109,17 +107,12 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `oppia.exploration.state.changed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#oppia-exploration-state-changed>`_
 * `edx.special_exam.practice.created
 <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-created-edx-special-exam-practice-created-and-edx-special-exam-timed-created>`_
-* `edx.special_exam.practice.updated
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-updated-edx-special-exam-practice-updated-and-edx-special-exam-timed-updated>`_
+* `edx.special_exam.practice.updated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-updated-edx-special-exam-practice-updated-and-edx-special-exam-timed-updated>`_
 * `edx.special_exam.practice.attempt.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-created-edx-special-exam-practice-attempt-created-and-edx-special-exam-timed-attempt-created>`_
-* `edx.special_exam.proctored.created
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-created-edx-special-exam-practice-created-and-edx-special-exam-timed-created>`_
-* `edx.special_exam.proctored.updated
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-updated-edx-special-exam-practice-updated-and-edx-special-exam-timed-updated>`_
-* `edx.special_exam.timed.created
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-created-edx-special-exam-practice-created-and-edx-special-exam-timed-created>`_
-* `edx.special_exam.timed.updated
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-updated-edx-special-exam-practice-updated-and-edx-special-exam-timed-updated>`_
+* `edx.special_exam.proctored.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-created-edx-special-exam-practice-created-and-edx-special-exam-timed-created>`_
+* `edx.special_exam.proctored.updated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-updated-edx-special-exam-practice-updated-and-edx-special-exam-timed-updated>`_
+* `edx.special_exam.timed.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-created-edx-special-exam-practice-created-and-edx-special-exam-timed-created>`_
+* `edx.special_exam.timed.updated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-special-exam-proctored-updated-edx-special-exam-practice-updated-and-edx-special-exam-timed-updated>`_
 * `edx.special_exam.timed.attempt.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-created-edx-special-exam-practice-attempt-created-and-edx-special-exam-timed-attempt-created>`_
 * `edx.special_exam.timed.attempt.deleted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-deleted-edx-special-exam-practice-attempt-deleted-and-edx-special-exam-timed-attempt-deleted>`_
 * `edx.special_exam.timed.attempt.ready_to_submit <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-special-exam-proctored-attempt-ready-to-submit-edx-special-exam-practice-attempt-ready-to-submit-and-edx-special-exam-timed-attempt-ready-to-submit>`_
@@ -129,17 +122,13 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.video.closed_captions.hidden <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-video-closed-captions-hidden>`_
 * `edx.video.closed_captions.shown <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-video-closed-captions-shown>`_
 * `load_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#load-video-edx-video-loaded>`_
-* `page_close
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#page-close>`_
+* `page_close <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#page-close>`_
 * `pause_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#pause-video-edx-video-paused>`_
 * `play_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html>`_
 * `seek_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#seek-video-edx-video-position-changed>`_
-* `seq_goto
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#seq-goto>`_
-* `seq_next
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#seq-next>`_
-* `seq_prev
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#seq-prev>`_
+* `seq_goto <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#seq-goto>`_
+* `seq_next <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#seq-next>`_
+* `seq_prev <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#seq-prev>`_
 * `show_transcript <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#show-transcript-edx-video-transcript-shown>`_
 * `speed_change_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#speed-change-video>`_
 * `stop_video <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#stop-video-edx-video-stopped>`_
