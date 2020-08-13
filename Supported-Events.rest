@@ -7,8 +7,6 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.cohort.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-cohort-created>`_
 * `edx.cohort.creation_requested <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-cohort-creation-requested>`_
 * `edx.cohort.user_added <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-cohort-user-added>`_
-* `edx.cohort.user_add_requested
-<https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/course_team_event_types.html#edx-cohort-user-add-requested>`_
 * `edx.cohort.user_removed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-cohort-user-removed>`_
 * `edx.done.toggled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-done-toggled>`_
 * `edx.librarycontentblock.content.assigned <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-librarycontentblock-content-assigned>`_
