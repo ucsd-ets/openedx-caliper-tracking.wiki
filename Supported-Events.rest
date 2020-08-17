@@ -139,25 +139,25 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 
 Undocumented
 ************
-* edx.bi.course.upgrade.sidebarupsell.displayed
 * edx.course.home.resume_course.clicked
+* edx.course.goal.added
+* edx.course.goal.updated
 * edx.grades.grading_policy_changed
 * edx.user.login
 * edx.user.logout
 * edx.user.settings.changed
 * edx.user.settings.viewed
-* openassessmentblock.save_files_descriptions
+* edx.bi.user.certificate.generate
 * edx.bi.user.account.authenticated
 * edx.bi.user.account.linked
-* edx.course.goal.added
-* edx.course.goal.updated
-* edx.bi.user.certificate.generate
 * edx.bi.email.sent
 * edx.bi.verify.submitted
 * edx.bi.schedule.suppressed
 * edx.bi.user.org_email.opted_in
 * edx.bi.user.org_email.opted_out
 * edx.bi.user.account.registered
+* edx.bi.course.upgrade.sidebarupsell.displayed
+* openassessmentblock.save_files_descriptions
 
 Coming Soon:
 ************
