@@ -158,9 +158,6 @@ Undocumented
 * edx.bi.user.org_email.opted_in
 * edx.bi.user.org_email.opted_out
 * edx.bi.user.account.registered
-* edx.course.enrollment.activated
-* edx.course.enrollment.deactivated
-* edx.course.enrollment.mode_changed
 
 Coming Soon:
 ************
