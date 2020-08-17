@@ -19,7 +19,6 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.bookmark.added <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-bookmark-added>`_
 * `edx.bookmark.listed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-bookmark-listed>`_
 * `edx.bookmark.removed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-bookmark-removed>`_
-* `edx.course.tool.accessed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-tool-accessed>`_
 * `edx.forum.comment.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-comment-created>`_
 * `edx.forum.response.created <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-response-created>`_
 * `edx.forum.response.voted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-forum-response-voted>`_
@@ -48,6 +47,7 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.course.student_notes.searched <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_searched>`_
 * `edx.course.student_notes.used_unit_link <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_used_unit_link>`_
 * `edx.course.student_notes.viewed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_viewed>`_
+* `edx.course.tool.accessed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-tool-accessed>`_
 * `openassessmentblock.get_peer_submission <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-get-peer-submission>`_
 * `openassessmentblock.get_submission_for_staff_grading <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-get-submission-for-staff-grading>`_
 * `openassessmentblock.peer_assess <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#openassessmentblock-peer-assess>`_
@@ -64,6 +64,7 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `xblock.poll.view_results <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-poll-view-results>`_
 * `xblock.survey.submitted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-survey-submitted>`_
 * `xblock.survey.view_results <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-survey-view-results>`_
+* `xblock.split_test.child_render <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-split-test-child-render>`_
 * `edx.problem.hint.demandhint_displayed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-problem-hint-demandhint-displayed>`_
 * `edx.problem.hint.feedback_displayed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-problem-hint-feedback-displayed>`_
 * `problem_check <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#problem-check>`_
@@ -87,7 +88,6 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.team.page_viewed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-team-page-viewed>`_
 * `edx.team.searched <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-team-searched>`_
 * `xmodule.partitions.assigned_user_to_partition <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xmodule-partitions-assigned-user-to-partition>`_
-* `xblock.split_test.child_render <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#xblock-split-test-child-render>`_
 * `book <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#book>`_
 * `textbook.pdf.thumbnails.toggled <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-thumbnails-toggled>`_
 * `textbook.pdf.thumbnail.navigated <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#textbook-pdf-thumbnail-navigated>`_
