@@ -40,7 +40,7 @@ The Open edX Caliper Tracking app transforms the following Open edX events:
 * `edx.course.enrollment.mode_changed <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-enrollment-mode-changed>`_
 * `edx.course.enrollment.upgrade.clicked <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-enrollment-upgrade-clicked>`_
 * `edx.course.enrollment.upgrade.succeeded <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx-course-enrollment-upgrade-succeeded>`_
-(NOTE - NOTES SECTION WAS REMOVED IN IRONWOOD - CANT TEST THESE)
+(NOTE - NOTES DJANGO FEATURE FLAG WAS REMOVED IN IRONWOOD - HOW TO ACTIVATE NOTES?  https://openedx.atlassian.net/browse/DEPR-18?utm_medium=referral-external&utm_source=jira-slack&utm_term= )
 * `edx.course.student_notes.added <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_added>`_
 * `edx.course.student_notes.deleted <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_deleted>`_
 * `edx.course.student_notes.edited <https://edx.readthedocs.io/projects/devdata/en/latest/internal_data_formats/tracking_logs/student_event_types.html#edx_course_student_notes_edited>`_
