@@ -1,3 +1,4 @@
+Note: `Documentation on generating Edx.bi events <https://docs.google.com/document/d/1_2nxhDHD5U5UCXLtJTu6mi_dn6EA1kU9xs52InGt-D4/edit#heading=h.gkwmfzbkkrjg>`_
 
 The Open edX Caliper Tracking app transforms the following Open edX events:
 
